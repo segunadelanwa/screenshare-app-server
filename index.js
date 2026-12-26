@@ -61,4 +61,8 @@ io.on('connection', (socket) => {
   });
 });
 
-server.listen(3001, () => console.log('Server on http://localhost:3001'));
+const PORT = process.env.PORT || 3001;
+
+server.listen(PORT, () => {
+  console.log(`SoughtOut Remote server running on port ${PORT}`);
+});
